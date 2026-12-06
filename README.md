@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/ramadansyahp36-cell/u-pucuys-vibe-check-d15fe71b/rank.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-vibe-check-d15fe71b)
 [![reward](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/ramadansyahp36-cell/u-pucuys-vibe-check-d15fe71b/reward.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-vibe-check-d15fe71b)
 
-One funny, specific line naming the vibe this codebase gives off — written by a program that inspects its own repository and tells the truth about it: a single Python file that exists only to write one sentence, dressed up with a license, a README, and a transcript bundle.
+One funny, specific line naming the vibe this codebase gives off — written by a program that inspects its own repository and tells the truth about it: a single Python file that exists only to write one sentence, dressed up with an MIT license and three README badges.
 
 ## Run it
 
